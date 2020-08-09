@@ -1,1 +1,1 @@
-[Meeting minutes 1](https://drive.google.com/file/d/1KrLA-8R--_Rg_Xro69ZcqUGhnqx5ORjP/view?usp=sharing)
+[Meeting minutes 1](https://docs.google.com/document/d/1KrLA-8R--_Rg_Xro69ZcqUGhnqx5ORjP/edit)
